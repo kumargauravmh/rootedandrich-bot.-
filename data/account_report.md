@@ -1,11 +1,11 @@
 Reference pages ranked by median engagement (likes + 3x comments, as % of followers)
 
-- theprimeadvice: 99,186 followers | avg 3,065 likes | median 3.305% | best post 3.305%
-- cashflowgodfather: 241,526 followers | avg 13,201 likes | median 2.496% | best post 23.708%
-- successskill: 937,807 followers | avg 8,177 likes | median 0.858% | best post 1.617%
-- rarementalities: 468,599 followers | avg 3,778 likes | median 0.659% | best post 2.655%
-- alphaadvice: 614,790 followers | avg 3,117 likes | median 0.494% | best post 1.344%
-- cashflowlaws: 52,773 followers | avg 499 likes | median 0.303% | best post 7.991%
-- traditional.male: 644,651 followers | avg 635 likes | median 0.071% | best post 0.391%
+- cashflowgodfather: 243,824 followers | avg 6,633 likes | median 1.03% | best post 10.733%
+- rarementalities: 467,624 followers | avg 5,731 likes | median 0.682% | best post 8.497%
+- successskill: 935,662 followers | avg 6,494 likes | median 0.644% | best post 1.809%
+- alphaadvice: 614,699 followers | avg 4,479 likes | median 0.588% | best post 1.522%
+- cashflowlaws: 63,277 followers | avg 707 likes | median 0.387% | best post 5.002%
+- traditional.male: 644,273 followers | avg 579 likes | median 0.055% | best post 0.341%
+- theprimeadvice: 103,282 followers | avg 0 likes | median 0% | best post 0%
 
 Winning posts kept as idea sources: 21
